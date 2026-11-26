@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: the text shown on the browser tab -->
+  <title>Arefa's Contract </title>
+
+  <!-- Fonts (needs internet; the page falls back to default fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- = THE QUESTION  -->
+  <main class="stage">
+    <section class="card" id="card">
+      <!-- small line above the title -->
+      <p class="eyebrow">Malik requires answers</p>
+
+      <!-- main title -->
+      <h1 class="title">Arefa, will you be my girlfriend?</h1>
+
+      <!-- message to her -->
+      <p class="message">
+        In the time i have spent talking to you, i never once wrestled against the idea of persuing an honest relationship with you.
+        That evidently led to this rather not so grand gesture which i hope earns me a few points for effort. I grow to like you with 
+        every hour that passes by and my minutes are occupied by my inability to filter out the racing thoughts of you. And yes i thought 
+        there would more time to waste before posing this question(please laugh).
+        
+      </p>
+
+      <div class="buttons">
+        <!--  button labels -->
+        <button id="yesBtn" class="btn btn-yes" type="button">Yes </button>
+
+        <!-- The slot keeps the layout from jumping when the No button starts running away -->
+        <div class="no-slot" id="noSlot">
+          <button id="noBtn" class="btn btn-no" type="button">No</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!--  THE "YES" SCENE -->
+  <section class="scene" id="scene" aria-hidden="true">
+
+    <!-- EDIT: the message that appears after the bunny arrives -->
+    <div class="final" id="final">
+      <h2>She said yes!!!</h2>
+      <p>I finally have my own pet bunny</p>
+      <button class="btn btn-replay" id="replayBtn" type="button">Watch again</button>
+    </div>
+
+    <div class="petals" id="petals"></div>
+
+    <div class="ground"></div>
+    <div class="flowers" id="flowers"></div>
+
+    <!-- The bunny (an SVG drawn by hand) -->
+    <div class="bunny" id="bunny">
+      <div class="bunny-hop">
+        <svg viewBox="0 0 140 110" xmlns="http://www.w3.org/2000/svg">
+          <!-- tail -->
+          <circle cx="24" cy="74" r="9" fill="#ffffff" stroke="#eadfe4" stroke-width="1.5"/>
+          <!-- back ear -->
+          <g class="ear ear-back">
+            <ellipse cx="92" cy="26" rx="6.5" ry="22" fill="#f4ebef" stroke="#eadfe4" stroke-width="1.5"/>
+            <ellipse cx="92" cy="28" rx="3" ry="15" fill="#ffc2d1"/>
+          </g>
+          <!-- back legs -->
+          <g class="leg leg-back">
+            <ellipse cx="46" cy="94" rx="17" ry="9" fill="#fbf7f9" stroke="#eadfe4" stroke-width="1.5"/>
+          </g>
+          <!-- body -->
+          <ellipse cx="60" cy="72" rx="35" ry="24" fill="#ffffff" stroke="#eadfe4" stroke-width="1.5"/>
+          <!-- front legs -->
+          <g class="leg leg-front">
+            <ellipse cx="84" cy="95" rx="6" ry="11" fill="#fbf7f9" stroke="#eadfe4" stroke-width="1.5"/>
+          </g>
+          <!-- head -->
+          <circle cx="100" cy="58" r="18" fill="#ffffff" stroke="#eadfe4" stroke-width="1.5"/>
+          <!-- front ear -->
+          <g class="ear ear-front">
+            <ellipse cx="107" cy="24" rx="6.5" ry="22" fill="#ffffff" stroke="#eadfe4" stroke-width="1.5"/>
+            <ellipse cx="107" cy="26" rx="3" ry="15" fill="#ffc2d1"/>
+          </g>
+          <!-- face -->
+          <circle cx="108" cy="54" r="2.7" fill="#3b2f35"/>
+          <circle cx="109" cy="53" r="0.9" fill="#ffffff"/>
+          <circle cx="104" cy="65" r="4.2" fill="#ffc2d1" opacity="0.75"/>
+          <ellipse cx="117" cy="60" rx="3" ry="2.3" fill="#ff8fab"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
